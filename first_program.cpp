@@ -1,6 +1,6 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Hello";
-    return 0;
+    std::cout << "Hello"; // "std::cout" prints Hello
+    return 0;            
 }
