@@ -1,8 +1,9 @@
 #include <iostream>
 
-// 1. Four ways to initialize 
+
 int main()
 {
+// 1. Four ways to initialize
     int a = 5; // copy-initialization
 	int b (6); // direct-initialization
 	int c {7}; // direct-list-initialization
