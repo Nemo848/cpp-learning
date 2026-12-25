@@ -10,3 +10,6 @@ I'm learning C++ from scratch using (https://www.learncpp.com) to prepare for US
 
 ### December 23, 2026
 - [variables_initialization.cpp](variables_initialization.cpp): My own homework code for lesson 1.4, variable assignment and initialization
+
+### December 25, 2026
+- [iostream_cout_cin_endl.cpp](iostream_cout_cin_endl.cpp): My own homework code for lesson 1.5, intro to iostream: cout, cin, and endl
