@@ -1,4 +1,4 @@
-# cpp-learning
+# c++-learning
 
 I'm learning C++ from scratch using (https://www.learncpp.com) to prepare for USACO and future jobs in computer engineering.
 
