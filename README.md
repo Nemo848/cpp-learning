@@ -1,4 +1,4 @@
-# cpp-learning
+# c++-learning
 
 I'm learning C++ from scratch using (https://www.learncpp.com) to prepare for USACO and future jobs in computer engineering.
 
@@ -13,3 +13,6 @@ I'm learning C++ from scratch using (https://www.learncpp.com) to prepare for US
 
 ### December 25, 2026
 - [iostream_cout_cin_endl.cpp](iostream_cout_cin_endl.cpp): My own homework code for lesson 1.5, intro to iostream: cout, cin, and endl
+
+### December 26, 2026
+- [literals_operators.cpp](lessons/literals_operators.cpp): My own homework code for lesson 1.9, introduction to literals and operators
