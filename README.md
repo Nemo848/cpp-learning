@@ -16,3 +16,6 @@ I'm learning C++ from scratch using (https://www.learncpp.com) to prepare for US
 
 ### December 26, 2026
 - [literals_operators.cpp](lessons/literals_operators.cpp): My own homework code for lesson 1.9, introduction to literals and operators
+  
+### December 31, 2026
+- [function_return_values.cpp](function_return_values.cpp): My own homework code for lesson 2.2, function return values (value-returning functions)
